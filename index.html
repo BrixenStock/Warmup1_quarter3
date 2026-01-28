@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box {
+            width: 300px;
+            padding: 20px;
+            border: 2px solid black;
+            margin: auto;
+            text-align: center;
+        }
+        input {
+            margin: 10px 0;
+            padding: 5px;
+            width: 80%;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Add Two Numbers</h2>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+        <br>
+        <button onclick="addNumbers()">Add</button> <!-- Button to trigger addition -->
+        <button onclick="SubtractNumbers()">Subtract</button> <!-- Button to trigger subtraction -->
+        <button onclick="MultiplyNumbers()">Multiply</button> <!-- Button to trigger multiplication -->
+        <button onclick="DivideNumbers()">Divide</button> <!-- Button to trigger division -->
+
+        <h3 id="result"></h3>
+        <h3 id="result2"></h3>
+        <h3 id="result3"></h3>
+        <h3 id="result4"></h3>
+    </div>
+
+    <script>
+        function addNumbers() {  // Function or group to add two numbers
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+
+            let sum = n1 + n2; // Adding two numbers
+            document.getElementById("result").innerHTML = "Addition Result: " + sum; // Displaying the result
+        }
+        function SubtractNumbers() {  // Function or group to subtract two numbers
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+
+            let diff = n1 - n2; // Subtracting two numbers
+            document.getElementById("result2").innerHTML = "Subtraction Result: " + diff; // Displaying the result
+        }
+        function MultiplyNumbers() {  // Function or group to multiply two numbers
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+
+            let prod = n1 * n2; // Multiplying two numbers
+            document.getElementById("result3").innerHTML = "Multiplication Result: " + prod; // Displaying the result
+        }
+        function DivideNumbers() {  // Function or group to divide two numbers
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+
+            let quo = n1 / n2; // Dividing two numbers
+            document.getElementById("result4").innerHTML = "Division Result: " + quo; // Displaying the result
+        }
+        
+    </script>
+
+
+</body>
+</html>
